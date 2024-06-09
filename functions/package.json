@@ -4,7 +4,7 @@
   "scripts": {
     "serve": "firebase emulators:start --only functions",
     "shell": "firebase functions:shell",
-    "start": "npm run shell",
+    "start": "node init && npm run shell",
     "deploy": "firebase deploy --only functions",
     "logs": "firebase functions:log"
   },
@@ -23,7 +23,7 @@
     "firebase-functions-test": "^3.1.0"
   },
   "private": false,
-  "version": "1.2.4",
+  "version": "1.2.5",
   "directories": {
     "lib": "lib"
   },
